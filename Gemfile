@@ -22,7 +22,7 @@ group :development do
   gem "rubocop", "1.92.3"
   gem "simplecov", "~> 0.17"
   gem "vcr", "~> 6.0"
-  gem "webmock", "~> 3.6"
+  gem "webmock", "~> 4.2"
   gem "webrick"
   gem "yard"
 end
